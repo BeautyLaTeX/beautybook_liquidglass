@@ -1,8 +1,6 @@
-# Beautybook LiquidGlass 7.0.1
+# Beautybook LiquidGlass 7.1.0
 
-Beautybook 是面向数学书稿、讲义和研究笔记的 LaTeX 模板。Beautybook 7.0.1 内置 **LiquidGlass 2.0.2**。LiquidGlass 是模板内置的玻璃材质宏包，也可独立移植到使用 tcolorbox 的文档。
-
-[LiquidGlass 2.0.2 便携包](portable/LiquidGlass-2.0.2.zip) · [图解手册](manual/LiquidGlass-Guide-2.0.2.pdf) · [便携示例源码](portable/example.tex)
+Beautybook 是面向数学书稿、讲义和研究笔记的 LaTeX 模板。Beautybook 7.1.0 内置 **LiquidGlass 2.1.0**。LiquidGlass 是模板内置的玻璃材质宏包，也可独立移植到使用 tcolorbox 的文档。
 
 ## 默认使用原版银蓝玻璃
 
